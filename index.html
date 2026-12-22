@@ -1,94 +1,185 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE TRADING KING INDIA</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-font-family:Arial,sans-serif;
-background:#07111f;
-color:white;
-text-align:center;
-}
-header{
-padding:22px 12px;
-background:#101e32;
-border-bottom:2px solid #e6b94c;
-}
-header h1{color:#f5c451;font-size:25px}
-header p{color:#c9d4e5;margin-top:8px}
-.hero{padding:65px 20px 45px}
-.hero h2{font-size:34px;color:#f5c451}
-.hero p{font-size:17px;line-height:1.7;margin:20px auto}
-.card{
-background:#12243a;
-border:1px solid #d6aa45;
-border-radius:16px;
-padding:25px 18px;
-margin:20px auto;
-max-width:480px;
-}
-.card h3{color:#f5c451;font-size:23px}
-ul{list-style:none;line-height:2.3;margin:18px}
-.join{
-display:inline-block;
-background:#16b86a;
-color:white;
-padding:16px 30px;
-border-radius:9px;
-text-decoration:none;
-font-size:18px;
-font-weight:bold;
-margin-top:15px;
-}
-.note{color:#b9c6d8;font-size:13px;margin-top:20px}
-footer{
-background:#101e32;
-padding:22px;
-color:#aebbd0;
-margin-top:35px;
-font-size:13px;
-}
-</style>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0b">
+    <meta
+      name="description"
+      content="Learn about the markets with The Trading King India. Explore trading education, market awareness and our Telegram community."
+    >
+    <title>The Trading King India — Learn the markets</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="brand" href="#home" aria-label="The Trading King India home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 4 28.7 8.8 35.4 8.5 36.1 15.1 41.5 19.2 38.3 25.1 40 31.6 33.7 34 31.1 40.2 24.7 38.4 19 42 14.8 36.8 8.1 36.2 7.5 29.5 2.8 25 6.1 19.1 4.7 12.5 11 10.1 14 4.1 20.2 5.9 24 4Z" transform="translate(2 1)" stroke="currentColor" stroke-width="1.5"/>
+              <path d="m14 29 6-7 5 4 9-11M14 34h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M31 15h3v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>THE TRADING KING</strong>
+            <span>INDIA <i></i> MARKET EDUCATION</span>
+          </span>
+        </a>
 
-<header>
-<h1>👑 THE TRADING KING INDIA</h1>
-<p>Learn • Understand • Grow</p>
-</header>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#learn">What you'll learn</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="https://t.me/THE_TRADING_KING_INDIA_FRE" target="_blank" rel="noopener noreferrer">
+            Join on Telegram <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+    </header>
 
-<section class="hero">
-<h2>WELCOME TRADERS</h2>
-<p>Welcome to The Trading King India.<br>
-Explore market education, trading knowledge
-and market updates.</p>
-</section>
+    <main id="main">
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A clearer view of the markets</div>
+          <h1>Build your market<br>knowledge. <span>Trade with</span><br><span class="gold-text">perspective.</span></h1>
+          <p class="hero-description">
+            Explore the language of markets, understand the moving parts and keep learning — one thoughtful step at a time.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="https://t.me/THE_TRADING_KING_INDIA_FRE" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.8 3.2-3.3 17.1c-.2 1.2-.9 1.5-1.9.9l-5.3-3.9-2.6 2.5c-.3.3-.5.5-1 .5l.4-5.4 9.9-9c.4-.4-.1-.6-.6-.2L5.2 19.1 0 17.5c-1.1-.4-1.1-1.1.2-1.6L20.5 8c.9-.3 1.7.2 1.3 1.2Z"/></svg>
+              Join our Telegram
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="#about">Discover our approach <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="pulse-dot"></span> Education first. Always.</div>
+        </div>
 
-<div class="card">
-<h3>📊 OUR CHANNEL</h3>
-<ul>
-<li>✓ Market Learning</li>
-<li>✓ Nifty & Bank Nifty Updates</li>
-<li>✓ Trading Education</li>
-<li>✓ Market Awareness</li>
-</ul>
-<a class="join"
-href="https://t.me/THE_TRADING_KING_INDIA_FRE"
-target="_blank">
-JOIN TELEGRAM NOW
-</a>
-<p class="note">Trading involves risk. No profits are guaranteed.</p>
-</div>
+        <div class="market-art" aria-label="Illustration of market candlesticks and an upward trend line" role="img">
+          <div class="art-glow"></div>
+          <div class="art-label"><span>MARKET NOTES</span><span class="live-dot"></span></div>
+          <div class="chart-grid"></div>
+          <div class="chart-axis"><span>OPEN</span><span>LEARN</span><span>REPEAT</span></div>
+          <svg class="chart-lines" viewBox="0 0 560 390" fill="none" aria-hidden="true">
+            <path d="M24 308 107 274 177 292 249 206 321 231 388 138 459 161 536 73" stroke="#D3A94F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 308 107 274 177 292 249 206 321 231 388 138 459 161 536 73V390H24V308Z" fill="url(#chart-fill)" opacity=".55"/>
+            <path d="M24 339H536M24 267H536M24 195H536M24 123H536" stroke="#fff" stroke-opacity=".07" stroke-dasharray="3 7"/>
+            <g stroke-width="2">
+              <path d="M68 221v86" stroke="#D3A94F"/><rect x="60" y="244" width="16" height="31" rx="2" fill="#D3A94F"/>
+              <path d="M137 187v104" stroke="#728D78"/><rect x="129" y="205" width="16" height="44" rx="2" fill="#728D78"/>
+              <path d="M207 220v93" stroke="#D3A94F"/><rect x="199" y="242" width="16" height="38" rx="2" fill="#D3A94F"/>
+              <path d="M277 141v100" stroke="#728D78"/><rect x="269" y="162" width="16" height="44" rx="2" fill="#728D78"/>
+              <path d="M347 161v99" stroke="#D3A94F"/><rect x="339" y="185" width="16" height="39" rx="2" fill="#D3A94F"/>
+              <path d="M417 90v99" stroke="#728D78"/><rect x="409" y="108" width="16" height="48" rx="2" fill="#728D78"/>
+              <path d="M487 98v96" stroke="#D3A94F"/><rect x="479" y="121" width="16" height="34" rx="2" fill="#D3A94F"/>
+            </g>
+            <circle cx="536" cy="73" r="5" fill="#E9C879"/><circle cx="536" cy="73" r="10" stroke="#E9C879" stroke-opacity=".35"/>
+            <defs><linearGradient id="chart-fill" x1="280" y1="73" x2="280" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#D3A94F" stop-opacity=".24"/><stop offset="1" stop-color="#D3A94F" stop-opacity="0"/></linearGradient></defs>
+          </svg>
+          <div class="chart-caption"><span class="caption-icon">↗</span><span><strong>Knowledge compounds</strong><small>Stay curious. Stay informed.</small></span></div>
+          <div class="art-index">01 / 03</div>
+        </div>
+      </section>
 
-<footer>
-<p>© 2026 THE TRADING KING INDIA</p>
-<p>Educational purposes only. Not investment advice.</p>
-</footer>
+      <div class="ticker" aria-label="Our values">
+        <div class="ticker-inner">
+          <span>LEARN THE BASICS</span><i></i><span>UNDERSTAND RISK</span><i></i><span>THINK INDEPENDENTLY</span><i></i><span>LEARN THE BASICS</span><i></i><span>UNDERSTAND RISK</span>
+        </div>
+      </div>
 
-</body>
+      <section class="about section-wrap section-pad" id="about">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Our perspective</p>
+          <h2>Markets move fast.<br><span>Learning takes intention.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="about-lead">The Trading King India is a space for people who want to understand markets — not just follow the noise.</p>
+          <p>We share educational perspectives on market concepts, trading terminology and the importance of risk awareness. Our aim is to help you ask better questions and build your own understanding, at your own pace.</p>
+          <a class="underlined-link" href="#learn">Explore our learning topics <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="learning section-pad" id="learn">
+        <div class="section-wrap">
+          <div class="learning-intro">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> Your learning journey</p>
+              <h2>Knowledge before<br><span>the next move.</span></h2>
+            </div>
+            <p>Markets reward preparation, not shortcuts. Start with the fundamentals and keep building a more informed perspective.</p>
+          </div>
+          <div class="learning-grid">
+            <article class="learning-card">
+              <span class="card-number">01</span>
+              <div class="learning-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M5 25V7m0 18h23M10 20l5-6 4 3 8-9M23 8h4v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Market foundations</h3>
+              <p>Get familiar with how markets work, key terminology and the factors that can influence price movements.</p>
+              <span class="card-tag">BUILD THE BASICS</span>
+            </article>
+            <article class="learning-card">
+              <span class="card-number">02</span>
+              <div class="learning-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 4 27 8v7c0 6.4-4.7 10.6-11 13-6.3-2.4-11-6.6-11-13V8l11-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m11 16 3.2 3.2 6.8-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Risk awareness</h3>
+              <p>Learn why every trading decision involves uncertainty and why understanding risk matters.</p>
+              <span class="card-tag">RESPECT UNCERTAINTY</span>
+            </article>
+            <article class="learning-card">
+              <span class="card-number">03</span>
+              <div class="learning-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 25V15m0 0c0-5.2-3.8-8-9-8v2c0 5.2 3.8 8 9 8Zm0-3c0-5.2 3.8-8 9-8v2c0 5.2-3.8 8-9 8Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 27h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <h3>Independent thinking</h3>
+              <p>Use educational insights as a starting point for your own research, reflection and decision-making.</p>
+              <span class="card-tag">STAY CURIOUS</span>
+            </article>
+          </div>
+          <p class="learning-note"><span aria-hidden="true">✳</span> Educational content is not a recommendation to buy or sell any financial instrument.</p>
+        </div>
+      </section>
+
+      <section class="contact section-wrap section-pad" id="contact">
+        <div class="contact-emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M42 8 35.7 39c-.5 2.2-1.7 2.7-3.5 1.7l-9.6-7-4.7 4.5c-.5.5-.9.9-1.8.9l.7-9.8L34.7 13c.8-.7-.2-1.1-1.1-.4L11 27.1l-9.4-3c-2-.6-2-2 .4-2.9L39 4.9c1.7-.7 3.2.4 3 3.1Z" fill="currentColor"/></svg>
+        </div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> The conversation starts here</p>
+        <h2>Keep learning.<br><span>Stay connected.</span></h2>
+        <p class="contact-copy">Join our Telegram channel for educational content and market perspectives from The Trading King India.</p>
+        <a class="button button-gold" href="https://t.me/THE_TRADING_KING_INDIA_FRE" target="_blank" rel="noopener noreferrer">
+          Join The Trading King India
+          <span aria-hidden="true">↗</span>
+        </a>
+        <p class="contact-handle">Find us on Telegram <span>@THE_TRADING_KING_INDIA_FRE</span></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main section-wrap">
+        <a class="brand footer-brand" href="#home" aria-label="The Trading King India home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4 28.7 8.8 35.4 8.5 36.1 15.1 41.5 19.2 38.3 25.1 40 31.6 33.7 34 31.1 40.2 24.7 38.4 19 42 14.8 36.8 8.1 36.2 7.5 29.5 2.8 25 6.1 19.1 4.7 12.5 11 10.1 14 4.1 20.2 5.9 24 4Z" transform="translate(2 1)" stroke="currentColor" stroke-width="1.5"/><path d="m14 29 6-7 5 4 9-11M14 34h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand-copy"><strong>THE TRADING KING</strong><span>INDIA <i></i> MARKET EDUCATION</span></span>
+        </a>
+        <p class="footer-note">Learn with intention. Think independently.</p>
+        <a class="footer-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-bottom section-wrap">
+        <p>© <span id="current-year">2026</span> The Trading King India. All rights reserved.</p>
+        <p class="disclaimer">For educational purposes only. Not investment advice. Trading involves risk, including the possible loss of capital. No returns are promised or guaranteed.</p>
+      </div>
+    </footer>
+  </body>
 </html>
-
